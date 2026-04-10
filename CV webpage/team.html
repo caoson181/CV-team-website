@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="team-bg">
+    <main class="team-shell team-shell-wide team-shell-poster">
+      <section class="team-hero">
+        <h1 class="team-title">Meet Our Team</h1>
+      </section>
+
+      <section class="team-stage team-stage-poster team-stage-row">
+        <button
+          class="team-nav team-nav-left"
+          type="button"
+          aria-label="Previous team members"
+          onclick="scrollCarousel(-1)"
+        >
+          &#10094;
+        </button>
+        <div class="carousel carousel-row" id="carousel"></div>
+        <button
+          class="team-nav team-nav-right"
+          type="button"
+          aria-label="Next team members"
+          onclick="scrollCarousel(1)"
+        >
+          &#10095;
+        </button>
+      </section>
+
+      <div class="team-dots" id="teamDots" aria-label="Team navigation dots"></div>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="team.js"></script>
+  </body>
+</html>
